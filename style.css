@@ -1,0 +1,462 @@
+body{
+    font-family: "Noto Sans", sans-serif;
+}
+.fs-7{
+    font-size: 13px !important;
+}
+.bg-yesil{
+    background-color: #006241 !important;
+}
+.text-yesil{
+  color: #006241 !important;
+}
+.giris:hover{
+    background-color: #006241 !important;
+    color: white !important;
+}
+.katil:hover{
+    background-color: #1E293B !important;
+}
+.alisveris:hover{
+    background-color: #007549 !important;
+}
+.nav-link{
+    letter-spacing: 1px !important; /*harflerin arasındaki boşluk*/
+}
+/* CAROUSELİN RESİM GEÇİŞ HIZI */
+.carousel-fade .carousel-item {
+  transition-duration: 0.3s; 
+}
+.carousel-indicators .yuvarlak{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #006241;
+}
+/* CAROUSEL BUTONLARIN HOVER OLDUĞUNDA GÖRÜNME OLAYI */
+.carousel:hover .carousel-control-prev{
+    visibility: visible !important;
+}
+.carousel:hover .carousel-control-next{
+    visibility: visible !important;
+}
+
+/* CAROUSEL BUTON ÖZELLEŞTİRME */
+.carousel-control-prev,
+.carousel-control-next {
+  visibility: hidden;
+  width: 50px; 
+  height: 50px; 
+  background-color: rgba(0,0,0,.2); 
+  border-radius: 50%;
+  top: 46%;
+  opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(0); /* Okun rengini beyaza çevirme */
+  width: 20px;
+}
+.carousel-control-prev {
+  left: 20px; 
+}
+.carousel-control-next {
+  right: 20px; 
+}
+
+/* İÇECEKLER */
+.containers{
+  margin-bottom: 110px;
+  margin-top: 110px;
+  margin-right: 80px;
+  margin-left: 80px;
+}
+.fs-8{
+  font-size: 18px;
+}
+.mt-6{
+  margin-top: 20px;
+}
+.py-6{
+  padding-bottom: 100px;
+  padding-top: 100px;
+}
+.px-6{
+  padding-right:80px ;
+  padding-left:80px;
+}
+
+/* ÖNERİLENLER CONTAINER */
+.oneriler-container {
+  padding: 80px 0px;
+}
+
+/* KAHVE BAŞLIKLARI */
+.kahve-baslik {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 0;
+  margin-top: 15px;
+  line-height: 1.3;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+/* İÇECEKLER - KAHVE GÖRSELLERİ */
+.kahve-container {
+  width: 100%;
+  max-width: 276px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kahve-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* İÇECEKLER ALANI - 2 KAHVE GÖRSELLERİ */
+.kahve-container-2 {
+  width: 100%;
+  max-width: 212px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kahve-img-2 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.kahve{
+ background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kahve-1{
+  background-color: white;
+  border-radius: 50%;
+  width: 212px;
+  height: 212px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* SWIPER ÖZELLEŞTİRME */
+.mySwiper {
+  padding-bottom: 50px;
+  position: relative;
+}
+
+.mySwiper2 {
+  padding-bottom: 50px;
+  position: relative;
+}
+
+/* Swiper navigation butonları */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #006241 !important;
+  background-color: rgba(255, 255, 255, 0.9);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  top: 35% !important;
+  margin-top: -25px;
+  z-index: 10;
+}
+
+.swiper-button-prev {
+  left: 10px !important;
+}
+
+.swiper-button-next {
+  right: 10px !important;
+}
+
+
+/* İkinci swiper butonları */
+.swiper-button-next-2,
+.swiper-button-prev-2 {
+  color: #006241 !important;
+  background-color: rgba(255, 255, 255, 0.9);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  top: 30% !important;
+  margin-top: -22px;
+  z-index: 10;
+}
+.swiper-button-prev-2 {
+  left: 10px !important;
+}
+
+.swiper-button-next-2 {
+  right: 10px !important;
+} 
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover,
+.swiper-button-next-2:hover,
+.swiper-button-prev-2:hover {
+  background-color: #006241;
+  color: white !important;
+  transform: scale(1.1);
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.swiper-button-next-2::after,
+.swiper-button-prev-2::after {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* İÇEÇEKLER ALANI - 2 */
+.bg-arkaplan{
+  background-color: #F2F0EB !important;
+}
+.detaylar{
+  bottom: 25px !important;
+  left: 25px !important;
+}
+
+/* Footer LOGO */
+.footer {
+  background-color: #006241;
+  margin-top: 160px;
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+.footer-logo {
+  top: -50px; /* Logoyu yukarı taşıyor */
+}
+
+.bg-footer-yesil{
+  background-color: #1E3932 !important;
+}
+.text-yazi-renk{
+color: #D4E9E2 !important;
+}
+
+.linkler a {
+  flex: 0 0 19%;
+  text-align: center;
+}
+
+/* ACCORDİON TASARIM */
+.accordion-button::after {
+  filter: invert(1); /*accordion butonda bulunan sağdaki okun rengini değiştirdi*/
+}
+
+.accordion-item {
+  border: none !important;
+  background-color: #1E3932 !important;
+}
+
+.nav-item.dropdown:hover .dropdown-menu{
+  display: block;
+}
+
+@media (max-width: 1280px) {
+  .kahveler {
+    transform: scale(0.8); /*kahveler divini %80 e küçültür*/
+  }
+  .kahve-container {
+    max-width: 220px;
+  }
+}
+
+@media screen and (max-width: 1025px) {
+  .linkler a {
+    flex: 0 0 100%; 
+  }
+  .offcanvas{
+    width: 75% !important;
+  }
+  .containers{
+    margin: 0px !important;
+    padding: 20px !important;
+  }
+  .oneriler-container {
+    padding: 40px 0px !important;
+  }
+  .containers h4{
+    font-size: 24px !important;
+  }
+  .containers span{
+    font-size: 14px !important;
+  }
+  .kahveler {
+    margin-top: 0px !important;
+  }
+  .kahve-container {
+    max-width: 180px;
+  }
+  .kahve-container-2 {
+    max-width: 150px;
+  }
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 40px;
+    height: 40px;
+    margin-top: -20px;
+    top: 30% !important;
+  }
+  .swiper-button-next-2,
+  .swiper-button-prev-2 {
+    width: 35px;
+    height: 35px;
+    margin-top: -17px;
+    top: 25% !important;
+  }
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 765px) {
+  .mobil {
+    padding-right: 0px !important;
+    padding-left: 0px !important;
+  }
+  .oneriler-container {
+    padding: 30px 0px !important;
+  }
+  .kahve-container {
+    max-width: 150px;
+  }
+  .kahve-container-2 {
+    max-width: 120px;
+  }
+  .kahve-baslik {
+    font-size: 14px !important;
+    margin-top: 10px !important;
+    line-height: 1.2 !important;
+  }
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 35px;
+    height: 35px;
+    margin-top: -17px;
+    top: 28% !important;
+  }
+  .swiper-button-next-2,
+  .swiper-button-prev-2 {
+    width: 30px;
+    height: 30px;
+    margin-top: -15px;
+    top: 22% !important;
+  }
+  .swiper-button-prev {
+    left: 5px !important;
+  }
+  .swiper-button-next {
+    right: 5px !important;
+  }
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 12px;
+  }
+  
+  /* Footer butonları 768px altında tam genişlik */
+  .butonlar {
+    flex-direction: column !important;
+    gap: 1rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+  .footer-btn {
+    width: 100% !important;
+    display: block !important;
+    text-align: center !important;
+    margin-bottom: 0 !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .oneriler-container {
+    padding: 20px 0px !important;
+  }
+  .kahve-container {
+    max-width: 110px;
+  }
+  .kahve-container-2 {
+    max-width: 90px;
+  }
+  .containers .fs-8 {
+    font-size: 14px !important;
+  }
+  .kahve-baslik {
+    font-size: 12px !important;
+    margin-top: 8px !important;
+    line-height: 1.1 !important;
+    padding: 0 2px;
+  }
+  .kahve-baslik {
+    font-size: 16px !important;
+    margin-top: 12px !important;
+  }
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 30px;
+    height: 30px;
+    margin-top: -15px;
+    top: 25% !important;
+  }
+  .swiper-button-next-2,
+  .swiper-button-prev-2 {
+    width: 25px;
+    height: 25px;
+    margin-top: -12px;
+    top: 20% !important;
+  }
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 10px;
+  }
+  .swiper-button-next-2::after,
+  .swiper-button-prev-2::after {
+    font-size: 8px;
+  }
+  /* 480px altında butonlar için ek düzenlemeler */
+  .butonlar {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  .footer-btn {
+    font-size: 14px !important;
+    padding: 0.75rem !important;
+  }
+}
